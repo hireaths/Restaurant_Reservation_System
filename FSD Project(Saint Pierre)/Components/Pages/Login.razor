@@ -1,28 +1,51 @@
 ﻿@page "/login"
+@using Microsoft.AspNetCore.Components.Forms
+@using Microsoft.AspNetCore.Components
 
 <PageTitle>Login | Saint Pierre</PageTitle>
 
 <div class="form-container">
+
     <h1>Welcome Back</h1>
     <p>Sign in to your Saint Pierre account.</p>
 
-    <form>
+    @if (Error == "1")
+    {
+        <p class="text-danger">
+            Incorrect email or password. Please try again.
+        </p>
+    }
+
+    <form method="post" action="/account/login">
+
+        <AntiforgeryToken />
+
         <label>Email Address</label>
         <input type="email"
-               placeholder="Enter your email" />
+               name="email"
+               placeholder="Enter your email"
+               required />
 
         <label>Password</label>
         <input type="password"
-               placeholder="Enter your password" />
+               name="password"
+               placeholder="Enter your password"
+               required />
 
-        <button type="button" class="primary-button">
+        <button type="submit" class="primary-button">
             Login
         </button>
+
     </form>
 
     <p>
         Don't have an account?
         <a href="/register">Register here</a>
     </p>
+
 </div>
 
+@code {
+    [SupplyParameterFromQuery(Name = "error")]
+    public string? Error { get; set; }
+}
