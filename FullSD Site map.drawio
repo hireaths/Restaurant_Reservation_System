@@ -1,0 +1,258 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="STaD0oucYhekzQ9fd5Rz">
+    <mxGraphModel dx="2227" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-2" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" x="-0.6723" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="240" />
+              <mxPoint x="70" y="240" />
+            </Array>
+            <mxPoint x="70" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Home page" vertex="1">
+          <mxGeometry height="60" width="130" x="320" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-4" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="240" as="sourcePoint" />
+            <mxPoint x="640" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="260" />
+            </Array>
+            <mxPoint x="690" y="240" as="sourcePoint" />
+            <mxPoint x="690" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-17" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="Login/Registration&lt;div&gt;Page&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-13" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="0.2653" as="geometry">
+            <mxPoint x="229.67" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-19" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Reservation&lt;div&gt;Page&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-14" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-36" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8zoldbvU3_KgyAQFc_gO-44">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="509.2068965517242" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Menu&amp;nbsp;&lt;div&gt;Page&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-63" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="About" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-16" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;startArrow=classic;startFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-46" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Membership&lt;div&gt;Page&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="User login page" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-25" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Date/time Avaliability" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="370" as="sourcePoint" />
+            <mxPoint x="-60" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-24" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-60" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Staff login page" vertex="1">
+          <mxGeometry height="60" width="120" x="-120" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-32" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Reservation&lt;div&gt;details&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="510" as="sourcePoint" />
+            <mxPoint x="50" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="510" as="sourcePoint" />
+            <mxPoint x="50" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-30" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-31">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Business reservation" vertex="1">
+          <mxGeometry height="60" width="120" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="invoice Sent" vertex="1">
+          <mxGeometry height="60" width="120" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-34" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Payment" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Receive Reservation Number" vertex="1">
+          <mxGeometry height="60" width="120" x="159.99999999999977" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-38" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="400" as="sourcePoint" />
+            <mxPoint x="630" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;startArrow=none;startFill=0;endFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1667" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="430" />
+            </Array>
+            <mxPoint x="630" y="400" as="sourcePoint" />
+            <mxPoint x="630" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="400" as="sourcePoint" />
+            <mxPoint x="530" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-42" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="400" as="sourcePoint" />
+            <mxPoint x="430" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Food&amp;nbsp;&lt;div&gt;menu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="390" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Drink&amp;nbsp;&lt;div&gt;Menu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="490" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Season&amp;nbsp;&lt;div&gt;menu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="80" x="590" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Membership status" vertex="1">
+          <mxGeometry height="60" width="110" x="305" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-51" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="530" as="sourcePoint" />
+            <mxPoint x="510" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-52" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="530" as="sourcePoint" />
+            <mxPoint x="510" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Membership application" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-54" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="240" as="sourcePoint" />
+            <mxPoint x="690" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-55" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-130" y="530" as="sourcePoint" />
+            <mxPoint x="-130" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-65" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="8zoldbvU3_KgyAQFc_gO-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DashBoard" vertex="1">
+          <mxGeometry height="60" width="120" x="-190" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-57" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="240" as="sourcePoint" />
+            <mxPoint x="-210" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-58" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-59" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-210" y="240" as="sourcePoint" />
+            <mxPoint x="-210" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-60" edge="1" parent="1" source="8zoldbvU3_KgyAQFc_gO-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="8zoldbvU3_KgyAQFc_gO-61">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-210" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Location" vertex="1">
+          <mxGeometry height="60" width="120" x="-270" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Map" vertex="1">
+          <mxGeometry height="60" width="120" x="-270" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="8zoldbvU3_KgyAQFc_gO-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Contacts" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="390" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
