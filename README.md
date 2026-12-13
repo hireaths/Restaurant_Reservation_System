@@ -1,1 +1,1 @@
-This Repository is for a Temasek Polytechnic, Computer engineering Course project for the Subject Full Stack Development. This repository consist of a Full-stack application of a Restaurant Reservation Management system for Saint Pierre. Done by Xiao Xuejia Kenny and Hadwin Paul Pinheiro
+This Repository is for a Temasek Polytechnic Computer engineering course project in the Subject of Full Stack Development. It consist of a Full-stack application of a Restaurant Reservation Management system for Saint Pierre. Done by Xiao Xuejia Kenny and Hadwin Paul Pinheiro
