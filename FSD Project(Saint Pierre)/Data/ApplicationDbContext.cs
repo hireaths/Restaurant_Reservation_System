@@ -10,5 +10,7 @@ namespace FSD_Project_Saint_Pierre_.Data
             : base(options)
         {
         }
+
+        public DbSet<MenuItem> MenuItems { get; set; }
     }
 }

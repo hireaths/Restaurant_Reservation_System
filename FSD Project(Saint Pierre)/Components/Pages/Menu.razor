@@ -1,38 +1,56 @@
-﻿<
-@page "/menu"
-/>
-<PageTitle>Menu | Saint Pierre</PageTitle>
+﻿@page "/menu"
+@page "/menu/{Type}"
+@using FSD_Project_Saint_Pierre_.Data
+@using Microsoft.EntityFrameworkCore
+@inject ApplicationDbContext Db
+
+<PageTitle>@current Menu | Saint Pierre</PageTitle>
 
 <div class="content-container">
     <h1>Our Menu</h1>
-    <p>Explore our selection of signature dishes.</p>
 
-    <h2>Starters</h2>
+    <nav class="menu-tabs">
+        <NavLink href="menu/food" Match="NavLinkMatch.All">Food</NavLink>
+        <NavLink href="menu/drinks" Match="NavLinkMatch.All">Drinks</NavLink>
+        <NavLink href="menu/seasonal" Match="NavLinkMatch.All">Seasonal</NavLink>
+    </nav>
 
-    <div class="menu-item">
-        <h3>Seared Scallops</h3>
-        <p>Fresh scallops with a delicate seasonal garnish.</p>
-        <strong>$28.00</strong>
-    </div>
+    @if (items.Count == 0)
+    {
+        <p>No items available right now.</p>
+    }
 
-    <div class="menu-item">
-        <h3>Roasted Pumpkin Soup</h3>
-        <p>Slow-roasted pumpkin with aromatic herbs.</p>
-        <strong>$18.00</strong>
-    </div>
+    @foreach (var group in items.GroupBy(i => i.Category))
+    {
+        <h2>@group.Key</h2>
 
-    <h2>Main Courses</h2>
-
-    <div class="menu-item">
-        <h3>Grilled Beef Tenderloin</h3>
-        <p>Premium beef served with seasonal vegetables.</p>
-        <strong>$58.00</strong>
-    </div>
-
-    <div class="menu-item">
-        <h3>Pan-Seared Salmon</h3>
-        <p>Fresh salmon with a light butter sauce.</p>
-        <strong>$42.00</strong>
-    </div>
+        @foreach (var item in group)
+        {
+            <div class="menu-item">
+                <h3>@item.Name</h3>
+                <p>@item.Description</p>
+                <strong>$@item.Price.ToString("0.00")</strong>
+            </div>
+        }
+    }
 </div>
 
+@code {
+    [Parameter] public string? Type { get; set; }
+
+    private MenuType current = MenuType.Food;
+    private List<MenuItem> items = new();
+
+    protected override async Task OnParametersSetAsync()
+    {
+        current = Enum.TryParse<MenuType>(Type, true, out var parsed)
+                  ? parsed
+                  : MenuType.Food;
+
+        items = await Db.MenuItems
+            .Where(i => i.IsAvailable && i.MenuType == current)
+            .OrderBy(i => i.Category)
+            .ThenBy(i => i.Name)
+            .ToListAsync();
+    }
+}

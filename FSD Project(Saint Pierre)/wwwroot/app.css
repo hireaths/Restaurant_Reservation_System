@@ -194,3 +194,20 @@ th, td {
         .nav-links a:hover {
             color: #B8A98A;
         }
+.menu-tabs {
+    display: flex;
+    gap: 25px;
+    margin: 25px 0 10px;
+    border-bottom: 1px solid #D8D2C5;
+}
+
+    .menu-tabs a {
+        text-decoration: none;
+        color: #343D32;
+        padding: 10px 4px;
+    }
+
+        .menu-tabs a.active {
+            border-bottom: 2px solid #343D32;
+            font-weight: bold;
+        }
